@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>SinOfCreed — Creator</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#080808;color:#f5f5f5;font-family:Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:22px 7%;background:rgba(8,8,8,.85);backdrop-filter:blur(15px);border-bottom:1px solid #222}
+.logo{font-size:22px;font-weight:800}.logo span{color:#888}
+.nav-links{display:flex;gap:28px;color:#aaa;font-size:14px}
+.nav-links a:hover{color:white}
+.nav-cta{border:1px solid #444;padding:9px 15px;border-radius:30px;font-size:13px}
+section{max-width:1100px;margin:auto;padding:110px 7%}
+.hero{min-height:90vh;display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:center}
+.eyebrow{color:#999;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+.dot{display:inline-block;width:7px;height:7px;background:#fff;border-radius:50%;margin-right:8px}
+h1{font-size:clamp(60px,9vw,110px);line-height:.9;margin:22px 0}
+h1 em{color:#777;font-style:normal}
+.hero-sub{font-size:20px;color:#bbb}.hero-text{max-width:580px;color:#999;margin:25px 0}
+.actions{display:flex;gap:12px;margin-top:30px}
+.button{display:inline-block;padding:13px 20px;border-radius:30px;border:1px solid #444}
+.primary{background:#fff;color:#080808;border-color:#fff}
+.ghost{color:#fff}
+.hero-card{height:430px;border:1px solid #292929;border-radius:25px;background:linear-gradient(145deg,#181818,#090909);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.monogram{font-size:80px;font-weight:900;letter-spacing:-8px}
+.hero-card-bottom{position:absolute;bottom:20px;left:22px;right:22px;display:flex;justify-content:space-between;color:#777;font-size:11px}
+.split{display:grid;grid-template-columns:.35fr 1fr;gap:70px;border-top:1px solid #222}
+.section-label{color:#666;font-size:12px;text-transform:uppercase;letter-spacing:2px}
+h2{font-size:clamp(42px,6vw,72px);line-height:1;margin-bottom:30px}
+h2 span{color:#666}
+.content p,.sponsor-content>p{color:#999;max-width:700px;margin-bottom:18px}
+.mini-grid{display:flex;gap:70px;margin-top:35px}
+.mini-grid small{display:block;color:#555;font-size:10px;letter-spacing:2px}
+.mini-grid strong{display:block;margin-top:5px}
+.section-head{margin-bottom:45px}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.work-card{min-height:260px;border:1px solid #252525;border-radius:20px;padding:28px;background:#0d0d0d;transition:.3s}
+.work-card:hover{transform:translateY(-7px);border-color:#555}
+.work-card span{color:#555;font-size:12px}.work-card h3{font-size:30px;margin:55px 0 10px}.work-card p{color:#777;font-size:14px}.arrow{margin-top:20px;color:#aaa}
+.sponsor{border-top:1px solid #222;border-bottom:1px solid #222}
+.sponsor-content{max-width:850px}.sponsor-content .button{margin-top:20px}
+.contact-content{max-width:850px}.email{display:inline-block;font-size:clamp(20px,4vw,40px);margin:10px 0 35px;border-bottom:1px solid #555}
+.socials{display:flex;gap:30px;color:#999}
+.socials a:hover{color:white}
+footer{padding:30px 7%;display:flex;justify-content:space-between;color:#555;font-size:12px;border-top:1px solid #222}
+@media(max-width:750px){
+.nav-links{display:none}.hero{grid-template-columns:1fr;padding-top:70px}.hero-card{height:260px}
+.work-grid{grid-template-columns:1fr}.split{grid-template-columns:1fr;gap:25px}
+section{padding:80px 7%}.mini-grid{gap:40px}.socials{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+<a class="logo" href="#home">Sin<span>Of</span>Creed</a>
+<div class="nav-links">
+<a href="#about">About</a><a href="#work">Work</a><a href="#sponsors">Sponsors</a><a href="#contact">Contact</a>
+</div>
+<a class="nav-cta" href="#contact">Let's Talk ↗</a>
+</nav>
+
+<section id="home" class="hero">
+<div>
+<p class="eyebrow"><span class="dot"></span> Creator based in Bangladesh</p>
+<h1>Mustakim<br><em>Uddin.</em></h1>
+<p class="hero-sub">Roblox Creator • VAL Trader • Content Creator</p>
+<p class="hero-text">Creating digital content, building ideas and sharing what I'm passionate about — online as <b>SinOfCreed</b>.</p>
+<div class="actions">
+<a class="button primary" href="#work">View My Content ↗</a>
+<a class="button ghost" href="#sponsors">Work With Me</a>
+</div>
+</div>
+<div class="hero-card"><div class="monogram">SOC</div><div class="hero-card-bottom"><span>01 / CREATOR</span><span>SinOfCreed®</span></div></div>
+</section>
+
+<section id="about" class="split">
+<div class="section-label">02 / About</div>
+<div class="content">
+<h2>More than<br><span>just content.</span></h2>
+<p>I'm <strong>Mustakim Uddin</strong>, a high school student, content creator, editor and trader based in Bangladesh. Online, I'm recognised as <strong>SinOfCreed</strong>.</p>
+<p>I create content and explore digital stuff that interests me — from Roblox and gaming to editing and trading.</p>
+<div class="mini-grid"><div><small>BASED IN</small><strong>Bangladesh</strong></div><div><small>KNOWN AS</small><strong>SinOfCreed</strong></div></div>
+</div>
+</section>
+
+<section id="work">
+<div class="section-head"><div class="section-label">03 / Work</div><h2>What I <span>create.</span></h2></div>
+<div class="work-grid">
+<article class="work-card"><span>01</span><h3>Roblox</h3><p>Gaming content, clips and creator-focused content.</p><div class="arrow">↗</div></article>
+<article class="work-card"><span>02</span><h3>Editing</h3><p>Short-form edits, visual content and creative projects.</p><div class="arrow">↗</div></article>
+<article class="work-card"><span>03</span><h3>Trading</h3><p>Exploring VAL trading and the digital side of markets.</p><div class="arrow">↗</div></article>
+</div>
+</section>
+
+<section id="sponsors" class="sponsor">
+<div class="section-label">04 / Partnerships</div>
+<div class="sponsor-content">
+<p class="eyebrow">For brands & creators</p>
+<h2>Let's make<br><span>something worth seeing.</span></h2>
+<p>I'm open to sponsorships, brand collaborations, gaming promotions and creative partnerships. If you're looking to reach a gaming-focused audience through authentic content, let's talk.</p>
+<a class="button primary" href="mailto:sinofcreedorg@gmail.com">Business Inquiries ↗</a>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="section-label">05 / Contact</div>
+<div class="contact-content">
+<h2>Have an idea?<br><span>Let's talk.</span></h2>
+<a class="email" href="mailto:sinofcreedorg@gmail.com">sinofcreedorg@gmail.com</a>
+<div class="socials"><a href="#">YouTube ↗</a><a href="#">Instagram ↗</a><a href="#">Discord ↗</a></div>
+</div>
+</section>
+
+<footer><span>© 2026 SinOfCreed</span><span>Built for the next chapter.</span></footer>
+
+</body>
+</html>
